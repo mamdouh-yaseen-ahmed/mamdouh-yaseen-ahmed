@@ -13,7 +13,7 @@ Data and information professional in the non-profit health sector, leading the i
 ## Experience
 
 ### Head of the Information Center Department (رئيس قسم مركز المعلومات), Mersal Foundation
-*Current*
+*Sep 2024 – Present*
 
 Leading the department responsible for the foundation's information: data governance and classification, data quality, reporting and dashboards, and decision support on services and their cost.
 

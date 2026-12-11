@@ -69,7 +69,7 @@ Owns the foundation's information: the data dictionary and definitions, data own
 
 | When | Role |
 | --- | --- |
-| Current | **Head of the Information Center Department**, Mersal Foundation |
+| Sep 2024 – Present | **Head of the Information Center Department**, Mersal Foundation |
 | Jan 2022 – Sep 2023 | **Data and Analysis Project Manager** (project role), Mersal Foundation |
 | Jan 2021 – Sep 2024 | **PKU Project Coordinator**, Mersal Foundation |
 | Jan 2019 – Sep 2024 | **Guest House Supervisor**, Mersal Foundation |
