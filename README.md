@@ -5,7 +5,7 @@
 I run the information center at a healthcare charity: how the foundation's data is defined, governed, measured and reported, and the analysis behind decisions on services and their cost.
 
 [![Email](https://img.shields.io/badge/Email-Mamdouhyasin20%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Mamdouhyasin20@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mamdouh--yasin-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mamdouh-yasin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mamdouh--yasin--bb9b1b168-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mamdouh-yasin-bb9b1b168)
 [![CV](https://img.shields.io/badge/CV-Markdown-374151?style=flat-square)](CV.md)
 [![CV PDF](https://img.shields.io/badge/CV-PDF-374151?style=flat-square)](cv/Mamdouh_Yaseen_CV.pdf)
 
@@ -198,7 +198,7 @@ Python and Power BI practice: notebooks, Power Query and DAX exercises, and smal
 ## Contact
 
 - Email: Mamdouhyasin20@gmail.com
-- LinkedIn: [linkedin.com/in/mamdouh-yasin](https://www.linkedin.com/in/mamdouh-yasin)
+- LinkedIn: [linkedin.com/in/mamdouh-yasin-bb9b1b168](https://www.linkedin.com/in/mamdouh-yasin-bb9b1b168)
 
 Full CV: [CV.md](CV.md) and [PDF](cv/Mamdouh_Yaseen_CV.pdf)
 
