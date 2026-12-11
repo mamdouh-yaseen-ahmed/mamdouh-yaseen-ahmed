@@ -19,20 +19,20 @@ Leading the department responsible for the foundation's information: data govern
 
 ### Mersal Foundation, project and operational roles
 
-**Data and Analysis Project Manager** *(project role)*, Jan 2022 to Present
+**Data and Analysis Project Manager** *(project role)*, Jan 2022 – Sep 2023
 
 - Organized, cleaned and analyzed data from the Mersal system to generate actionable insights.
 - Developed integrated reports across multiple departments, improving operational efficiency.
 - Monitored progress, identified areas for improvement and implemented corrective measures.
 - Delivered data-driven solutions to improve system quality and project outcomes.
 
-**PKU Project Coordinator**, Jan 2021 to Present
+**PKU Project Coordinator**, Jan 2021 – Sep 2024
 
 - Coordinated all aspects of the PKU project, ensuring smooth execution and stakeholder satisfaction.
 - Monitored external and internal issues affecting project outcomes and strategic direction.
 - Managed supplier orders and resolved complaints, and developed plans to improve processes.
 
-**Guest House Supervisor**, Jan 2019 to Present
+**Guest House Supervisor**, Jan 2019 – Sep 2024
 
 - Led a services team, maintained hospitality standards and resolved guest concerns.
 - Managed daily operations and achieved strong guest satisfaction.

@@ -70,9 +70,9 @@ Owns the foundation's information: the data dictionary and definitions, data own
 | When | Role |
 | --- | --- |
 | Current | **Head of the Information Center Department**, Mersal Foundation |
-| Jan 2022 to Present | **Data and Analysis Project Manager** (project role), Mersal Foundation |
-| Jan 2021 to Present | **PKU Project Coordinator**, Mersal Foundation |
-| Jan 2019 to Present | **Guest House Supervisor**, Mersal Foundation |
+| Jan 2022 – Sep 2023 | **Data and Analysis Project Manager** (project role), Mersal Foundation |
+| Jan 2021 – Sep 2024 | **PKU Project Coordinator**, Mersal Foundation |
+| Jan 2019 – Sep 2024 | **Guest House Supervisor**, Mersal Foundation |
 | Aug 2018 to Jan 2019 | **Material Quality Officer**, Orascom Construction, Grand Museum |
 | Jun 2018 to Aug 2018 | **Safety Officer**, Orascom Construction, Grand Museum |
 | May 2017 to May 2018 | **Mechanical Fitter and Team Coordinator**, Orascom Construction, New Capital Power Station |
@@ -81,7 +81,7 @@ Owns the foundation's information: the data dictionary and definitions, data own
 ### Roles in detail
 
 <details>
-<summary><strong>Data and Analysis Project Manager</strong>, Mersal Foundation · Jan 2022 to Present · project role</summary>
+<summary><strong>Data and Analysis Project Manager</strong>, Mersal Foundation · Jan 2022 – Sep 2023 · project role</summary>
 
 - Organized, cleaned and analyzed data from the Mersal system to generate actionable insights.
 - Developed integrated reports across multiple departments, improving operational efficiency.
@@ -91,7 +91,7 @@ Owns the foundation's information: the data dictionary and definitions, data own
 </details>
 
 <details>
-<summary><strong>PKU Project Coordinator</strong>, Mersal Foundation · Jan 2021 to Present</summary>
+<summary><strong>PKU Project Coordinator</strong>, Mersal Foundation · Jan 2021 – Sep 2024</summary>
 
 - Coordinated all aspects of the PKU project, ensuring smooth execution and stakeholder satisfaction.
 - Monitored external and internal issues affecting project outcomes and strategic direction.
@@ -100,7 +100,7 @@ Owns the foundation's information: the data dictionary and definitions, data own
 </details>
 
 <details>
-<summary><strong>Guest House Supervisor</strong>, Mersal Foundation · Jan 2019 to Present</summary>
+<summary><strong>Guest House Supervisor</strong>, Mersal Foundation · Jan 2019 – Sep 2024</summary>
 
 - Led a services team, maintained hospitality standards and resolved guest concerns.
 - Managed daily operations and achieved strong guest satisfaction.
