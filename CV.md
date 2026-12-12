@@ -2,7 +2,7 @@
 
 **Head of the Information Center Department, Mersal Foundation**
 
-Email: Mamdouhyasin20@gmail.com | LinkedIn: [linkedin.com/in/mamdouh-yasin-bb9b1b168](https://www.linkedin.com/in/mamdouh-yasin-bb9b1b168)
+Email: mamdouhyasin30@gmail.com | LinkedIn: [linkedin.com/in/mamdouh-yasin-bb9b1b168](https://www.linkedin.com/in/mamdouh-yasin-bb9b1b168)
 
 ---
 
