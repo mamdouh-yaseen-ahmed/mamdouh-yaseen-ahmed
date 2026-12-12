@@ -11,6 +11,14 @@ I run the information center at a healthcare charity: how the foundation's data 
 
 `Excel 365 · Power Query · Power Pivot · DAX` `SQL Server` `Power BI` `Looker Studio` `Odoo` `AppSheet`
 
+## Selected work
+
+Two pieces published end to end, both on clearly labelled synthetic data:
+
+- **[case-management-analysis](https://github.com/mamdouh-yaseen-ahmed/case-management-analysis)**: cleaning a messy case-management dataset and testing whether a productivity number in the monthly report is real. Python, pandas, fixed 90-day cohorts, six charts, and the findings written up as recommendations. The conclusion is that the apparent decline was an artefact and the real change was in the service mix.
+- **[reporting-dashboard](https://github.com/mamdouh-yaseen-ahmed/reporting-dashboard)**: the reporting layer for the same domain. Star schema, metric views, the DAX measures that mirror them, and a dashboard that opens in the browser with no build step. [Live dashboard](https://mamdouh-yaseen-ahmed.github.io/reporting-dashboard/).
+
+
 ---
 
 ## Skills
@@ -204,4 +212,4 @@ Full CV: [CV.md](CV.md) and [PDF](cv/Mamdouh_Yaseen_CV.pdf)
 
 ---
 
-Code samples and project repositories are being added. The repository list here is thin for now on purpose: the work is being cleaned of anything internal before it goes up.
+Anything published here uses synthetic data unless it says otherwise. Real work stays inside the organisation it belongs to.
